@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://balrogsiteservices.com/sitemap.xml
